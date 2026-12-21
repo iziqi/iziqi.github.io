@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Publication thumbnail placeholder</title>
+  <desc id="desc">A simple abstract document thumbnail used when no publication image is configured.</desc>
+  <rect width="640" height="400" fill="#f7f9fa"/>
+  <rect x="70" y="58" width="500" height="284" rx="8" fill="#ffffff" stroke="#d8dee2" stroke-width="4"/>
+  <rect x="112" y="104" width="238" height="22" rx="4" fill="#2f7f93" opacity="0.85"/>
+  <rect x="112" y="150" width="416" height="14" rx="3" fill="#7a8288" opacity="0.32"/>
+  <rect x="112" y="180" width="372" height="14" rx="3" fill="#7a8288" opacity="0.26"/>
+  <rect x="112" y="210" width="390" height="14" rx="3" fill="#7a8288" opacity="0.22"/>
+  <rect x="112" y="262" width="118" height="42" rx="5" fill="#0ea1c5" opacity="0.9"/>
+  <rect x="250" y="262" width="118" height="42" rx="5" fill="#2f7f93" opacity="0.8"/>
+  <rect x="388" y="262" width="118" height="42" rx="5" fill="#7a8288" opacity="0.45"/>
+</svg>
